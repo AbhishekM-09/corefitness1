@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CORE FITNESS GYM | Premium Fitness & Zumba Studio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span>CORE</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="programs.html" class="nav-link">Programs</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-background">
+      <div class="gradient-orb gradient-orb-1"></div>
+      <div class="gradient-orb gradient-orb-2"></div>
+      <div class="gradient-orb gradient-orb-3"></div>
+    </div>
+    <div class="stars"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          <h1><span class="title-word">TRANSFORM</span></h1>
+          <h1><span class="title-word">YOUR BODY</span></h1>
+          <h1><span class="title-word">ELEVATE YOUR LIFE</span></h1>
+        </h1>
+        <p class="hero-subtitle">Belagavi's premium fitness & Zumba destination • Unleash Your Potential</p>
+      </div>
+      
+      <div class="hero-features">
+        <div class="feature-item">
+          <span class="feature-icon">💪</span>
+          <span>Expert Trainers</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🎵</span>
+          <span>Dynamic Zumba</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">⚡</span>
+          <span>High Energy</span>
+        </div>
+      </div>
+
+      <div class="cta-buttons">
+        <button class="btn btn-primary btn-glow" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+          <span class="btn-text">JOIN NOW</span>
+          <span class="btn-icon">→</span>
+        </button>
+        <button class="btn btn-secondary" onclick="document.getElementById('programs').scrollIntoView({behavior: 'smooth'})">
+          <span class="btn-text">EXPLORE PROGRAMS</span>
+          <span class="btn-icon">↓</span>
+        </button>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+        <p>Scroll to explore</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="stats-container">
+      <div class="stat-item">
+        <div class="stat-number" data-target="500">0+</div>
+        <div class="stat-label">Members</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="5">0+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="100">0%</div>
+        <div class="stat-label">Energy Guaranteed</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Preview -->
+  <section class="programs">
+    <div class="programs-container">
+      <h2>Our Programs</h2>
+      <div class="programs-grid">
+        <div class="program-card">
+          <img src="images/weight%20training.png" alt="Weight Training" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+          <h3>Weight Training</h3>
+          <p>Build strength and muscle with our expert-guided weight training programs.</p>
+        </div>
+        <div class="program-card">
+          <img src="images/cardio.png" alt="Cardio Fitness" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+          <h3>Cardio Fitness</h3>
+          <p>Boost your endurance and heart health with our dynamic cardio sessions.</p>
+        </div>
+        <div class="program-card">
+          <img src="images/zumba.png" alt="Zumba Dance" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+          <h3>Zumba Dance</h3>
+          <p>Experience the joy of dance with our energetic Zumba fitness classes.</p>
+        </div>
+        <div class="program-card">
+          <img src="images/personal traning.png" alt="Personal Coaching" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+          <h3>Personal Coaching</h3>
+          <p>Get personalized training plans tailored to your fitness goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-container">
+      <div class="section-header">
+        <h2>What Our Members Say</h2>
+        <p>Real stories from real members who transformed their lives with CORE MULTI FITNESS GYM.</p>
+      </div>
+      <div class="testimonial-carousel">
+        <div class="testimonial-slide active">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <div class="testimonial-text">"Super dancer. Amazing energy. Well known Zumba instructor in North Karnataka."</div>
+            <div class="testimonial-author">- Prince P · 3 years ago</div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <div class="testimonial-text">"Positive Communication, Quality, Professionalism."</div>
+            <div class="testimonial-author">- Aakaash Kotagi · 4 years ago</div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <div class="testimonial-text">"New"</div>
+            <div class="testimonial-author">- Soumya Hiremath · 1 week ago</div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <div class="testimonial-text">"CORE FITNESS GYM – Premium training experience."</div>
+            <div class="testimonial-author">- Rakesh Talawar · 2 years ago</div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <h2>Start Your Fitness</h2> 
+    <h2>Journey Today</h2>
+    <a href="#contact" class="btn btn-dark">Book Free Trial</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="programs-container">
+      <h2 class="section-title animate-on-scroll">About CORE FITNESS</h2>
+      <p class="brand-story animate-on-scroll">
+        Located in the heart of Belagavi at Sports Complex, near Dharmanath Circle, CORE MULTI FITNESS GYM has been
+        Belagavi's premier fitness destination for over 5 years. We combine state-of-the-art equipment with expert
+        guidance to help you achieve your fitness goals. Our Zumba and dance fitness programs are led by renowned
+        instructors, bringing energy and joy to every session.
+      </p>
+      <div class="mission-statement animate-on-scroll">
+        <h3>We Don't Just Train Bodies, We Build Confidence</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trainers Section -->
+  <section class="trainers-section">
+    <div class="stats-container">
+      <h2 class="section-title animate-on-scroll">Meet Our Trainers</h2>
+      <div class="trainer-card animate-on-scroll">
+        <div class="trainer-image">
+          <img src="https://via.placeholder.com/200x200/00FF9C/000000?text=Zumba+Instructor" alt="Zumba Instructor">
+          <div class="trainer-overlay">
+            <div class="social-icons">
+              <a href="#" class="social-icon">📘</a>
+              <a href="#" class="social-icon">📷</a>
+              <a href="#" class="social-icon">🐦</a>
+            </div>
+          </div>
+        </div>
+        <h3>Zumba Instructor</h3>
+        <p>Expert in dance fitness and Zumba choreography</p>
+      </div>
+      <div class="trainer-card animate-on-scroll">
+        <div class="trainer-image">
+          <img src="https://via.placeholder.com/200x200/00D1FF/000000?text=Strength+Coach" alt="Strength Coach">
+          <div class="trainer-overlay">
+            <div class="social-icons">
+              <a href="#" class="social-icon">📘</a>
+              <a href="#" class="social-icon">📷</a>
+              <a href="#" class="social-icon">🐦</a>
+            </div>
+          </div>
+        </div>
+        <h3>Strength Coach</h3>
+        <p>Specialized in weight training and muscle building</p>
+      </div>
+      <div class="trainer-card animate-on-scroll">
+        <div class="trainer-image">
+          <img src="https://via.placeholder.com/200x200/FF6A00/000000?text=Personal+Trainer" alt="Personal Trainer">
+          <div class="trainer-overlay">
+            <div class="social-icons">
+              <a href="#" class="social-icon">📘</a>
+              <a href="#" class="social-icon">📷</a>
+              <a href="#" class="social-icon">🐦</a>
+            </div>
+          </div>
+        </div>
+        <h3>Personal Trainer</h3>
+        <p>Dedicated to personalized fitness coaching</p>
+      </div>
+    </div>
+  </section> 
+
+  <!-- Full Programs Section -->
+  <section id="programs" class="full-programs-section">
+    <div class="programs-container">
+      <h2 class="section-title animate-on-scroll">Our Detailed Programs</h2>
+      
+      <div class="program-detail animate-on-scroll">
+        <div class="program-content">
+          <h3>Weight Training</h3>
+          <p>Our weight training programs are designed to build strength, increase muscle mass, and improve overall body composition. With state-of-the-art equipment and expert guidance, you'll see results faster than ever.</p>
+          <ul>
+            <li>Free weights and machines</li>
+            <li>Personalized training plans</li>
+            <li>Progress tracking</li>
+            <li>Nutrition guidance</li>
+          </ul>
+        </div>
+        <div class="program-image">
+          <img src="images/weight%20training.png" alt="Weight Training" style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px;">
+        </div>
+      </div>
+
+      <div class="program-detail animate-on-scroll reverse">
+        <div class="program-content">
+          <h3>Cardio Fitness</h3>
+          <p>Boost your cardiovascular health and endurance with our dynamic cardio programs. From treadmills to cycling classes, we offer variety to keep you motivated and engaged.</p>
+          <ul>
+            <li>Treadmills and ellipticals</li>
+            <li>Group cardio classes</li>
+            <li>Heart rate monitoring</li>
+            <li>Varied intensity levels</li>
+          </ul>
+        </div>
+        <div class="program-image">
+          <img src="images/cardio.png" alt="Cardio Fitness" style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px;">
+        </div>
+      </div>
+
+      <div class="program-detail animate-on-scroll">
+        <div class="program-content">
+          <h3>Zumba Dance</h3>
+          <p>Experience the fun of fitness with our Zumba dance classes. Led by certified instructors, these high-energy sessions combine Latin rhythms with easy-to-follow moves for an unforgettable workout.</p>
+          <ul>
+            <li>Latin dance fusion</li>
+            <li>Certified instructors</li>
+            <li>All fitness levels welcome</li>
+            <li>Music and movement therapy</li>
+          </ul>
+        </div>
+        <div class="program-image">
+          <img src="images/zumba.png" alt="Zumba Dance" style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px;">
+        </div>
+      </div>
+
+      <div class="program-detail animate-on-scroll reverse">
+        <div class="program-content">
+          <h3>Personal Coaching</h3>
+          <p>Get one-on-one attention with our certified personal trainers. We'll create a customized fitness plan based on your goals, schedule, and current fitness level.</p>
+          <ul>
+            <li>Customized workout plans</li>
+            <li>One-on-one sessions</li>
+            <li>Goal setting and tracking</li>
+            <li>Advanced techniques</li>
+          </ul>
+        </div>
+        <div class="program-image">
+          <img src="images/personal%20traning.png" alt="Personal Coaching" style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing-section">
+    <div class="programs-container">
+      <h2 class="section-title animate-on-scroll">Pricing Plans</h2>
+      <p class="section-subtitle animate-on-scroll">Choose the plan that fits your fitness goals</p>
+      <div class="pricing-cards">
+        <div class="pricing-card animate-on-scroll">
+          <h3>Basic Plan</h3>
+          <div class="price">₹999<span>/month</span></div>
+          <ul>
+            <li>Gym access</li>
+            <li>Basic equipment</li>
+            <li>Locker facility</li>
+            <li>1 group class/week</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Choose Plan</a>
+        </div>
+        <div class="pricing-card popular animate-on-scroll">
+          <div class="popular-badge">Most Popular</div>
+          <h3>Standard Plan</h3>
+          <div class="price">₹1499<span>/month</span></div>
+          <ul>
+            <li>All Basic features</li>
+            <li>Unlimited group classes</li>
+            <li>Personal trainer session</li>
+            <li>Nutrition consultation</li>
+            <li>Sauna access</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Choose Plan</a>
+        </div>
+        <div class="pricing-card animate-on-scroll">
+          <h3>Premium Plan</h3>
+          <div class="price">₹1999<span>/month</span></div>
+          <ul>
+            <li>All Standard features</li>
+            <li>2 personal trainer sessions</li>
+            <li>Priority booking</li>
+            <li>Guest passes</li>
+            <li>Advanced equipment access</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Choose Plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+ <section id="gallery" class="gallery-section">
+    <div class="programs-container">
+      <h2 class="section-title animate-on-scroll">Gallery</h2>
+      <p class="section-subtitle animate-on-scroll">Experience the energy and transformation at CORE MULTI FITNESS</p>
+      <div class="gallery-grid">
+        <div class="gallery-item animate-on-scroll">
+          <img src="https://via.placeholder.com/400x300/00FF9C/000000?text=Gym+Equipment" alt="Gym Equipment">
+          <div class="gallery-overlay">
+            <h4>State-of-the-Art Equipment</h4>
+          </div>
+        </div>
+        <div class="gallery-item animate-on-scroll">
+          <img src="https://via.placeholder.com/400x300/00D1FF/000000?text=Zumba+Class" alt="Zumba Class">
+          <div class="gallery-overlay">
+            <h4>Energetic Zumba Sessions</h4>
+          </div>
+        </div>
+        <div class="gallery-item animate-on-scroll">
+          <img src="https://via.placeholder.com/400x300/FF6A00/000000?text=Weight+Training" alt="Weight Training">
+          <div class="gallery-overlay">
+            <h4>Strength & Conditioning</h4>
+          </div>
+        </div>
+        <div class="gallery-item animate-on-scroll">
+          <img src="https://via.placeholder.com/400x300/00FF9C/00D1FF?text=Cardio+Area" alt="Cardio Area">
+          <div class="gallery-overlay">
+            <h4>Cardio Zone</h4>
+          </div>
+        </div>
+        <div class="gallery-item animate-on-scroll">
+          <img src="https://via.placeholder.com/400x300/FF6A00/00FF9C?text=Group+Class" alt="Group Class">
+          <div class="gallery-overlay">
+            <h4>Group Fitness Classes</h4>
+          </div>
+        </div>
+        <div class="gallery-item animate-on-scroll">
+          <img src="https://via.placeholder.com/400x300/00D1FF/FF6A00?text=Transformation" alt="Transformation">
+          <div class="gallery-overlay">
+            <h4>Member Transformations</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> 
+
+  <!-- Full Testimonials Section -->
+  <section id="testimonials" class="full-testimonials-section">
+    <div class="programs-container">
+      <h2 class="section-title animate-on-scroll">Member Testimonials</h2>
+      <p class="section-subtitle animate-on-scroll">Hear from our satisfied members and their fitness journeys</p>
+      <div class="testimonials-grid">
+        <div class="testimonial-card animate-on-scroll">
+          <div class="stars">★★★★★</div>
+          <p>"Super dancer. Amazing energy. Well known Zumba instructor in North Karnataka."</p>
+          <div class="testimonial-author">- Prince P <span>3 years ago</span></div>
+        </div>
+        <div class="testimonial-card animate-on-scroll">
+          <div class="stars">★★★★★</div>
+          <p>"Positive Communication, Quality, Professionalism"</p>
+          <div class="testimonial-author">- Aakaash Kotagi <span>4 years ago</span></div>
+        </div>
+        <div class="testimonial-card animate-on-scroll">
+          <div class="stars">★★★★★</div>
+          <p>"New"</p>
+          <div class="testimonial-author">- Soumya Hiremath <span>1 week ago</span></div>
+        </div>
+        <div class="testimonial-card animate-on-scroll">
+          <div class="stars">★★★★★</div>
+          <p>"Local Guide · 3 reviews · 1 photo"</p>
+          <div class="testimonial-author">- Rakesh Talawar <span>2 years ago</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="programs-container">
+      <h2 class="section-title animate-on-scroll">Contact Us</h2>
+      <p class="section-subtitle animate-on-scroll">Get in touch and start your fitness journey</p>
+      <div class="contact-content">
+        <div class="contact-info animate-on-scroll">
+          <h3>Get In Touch</h3>
+          <div class="brand-names">
+            <h4>CORE FITNESS GYM</h4>
+            <h4>FINESSE DANCE & ZUMBA FITNESS STUDIO</h4>
+          </div>
+          <div class="contact-details">
+            <div class="detail-item">
+              <strong>📍 Address:</strong><br>
+              CORE FITNESS GYM,<br>
+              <br>
+              Shivaji Nagar, Belagavi, Karnataka 590016
+            </div>
+            <div class="detail-item">
+              <strong>📞 Phone:</strong><br>
+              XXXXXXXXXX
+            </div>
+            <div class="detail-item">
+              <strong>🕒 Hours:</strong><br>
+              Mon - Sat: 5:00 AM - 10:00 PM<br>
+              Sunday: 7:00 AM - 8:00 PM
+            </div>
+          </div>
+          <div class="social-links">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+              <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form animate-on-scroll">
+          <h3>Send Us a Message</h3>
+          <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <input type="email" placeholder="Email Address">
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn btn-primary">Get Started</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <div class="programs-container">
+      <h2 class="section-title animate-on-scroll">Find Us</h2>
+      <div class="map-container animate-on-scroll">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30702.654999999995!2d74.474!3d15.8497!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTXCsDUwJzU5LjAiTiA3NMKwMjgnMjYuMyJF!5e0!3m2!1sen!2sin!4v1634567890123!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>CORE FITNESS GYM - Your ultimate fitness destination with state-of-the-art equipment and expert trainers.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact Info</h3>
+        <p><i class="fas fa-map-marker-alt"></i>CORE FITNESS GYM,<br>
+            Shivaji Nagar, Belagavi, Karnataka 590016</p>
+        <p><i class="fas fa-phone"></i> XXXXXXXXXX</p>
+        <p><i class="fas fa-envelope"></i> info@corefitness.com</p>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CORE MULTI FITNESS GYM. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
